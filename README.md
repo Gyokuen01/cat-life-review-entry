@@ -28,6 +28,7 @@ python3 main.py
 
 Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`).
 Deterministic: every run writes byte-identical output.
+Verified: the output is 130 bytes / 128 characters, one line, no trailing newline.
 
 ## Entry
 
